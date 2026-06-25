@@ -1,0 +1,27 @@
+{
+  "grid_size": 50,
+  "runtime_s": 271.2151560783386,
+  "figure": "E:\\桌面2.0\\裁剪工具\\v9_3d_preview_out\\v9_preview_50cubed_3d_snapshots.png",
+  "summary": {
+    "Control": {
+      "final_cancer": 66440,
+      "final_dht": 0,
+      "final_diameter_um": 787.8263884653384
+    },
+    "HT 40": {
+      "final_cancer": 43328,
+      "final_dht": 6131,
+      "final_diameter_um": 720.680234339424
+    },
+    "HT 80": {
+      "final_cancer": 10233,
+      "final_dht": 3567,
+      "final_diameter_um": 614.8024717755478
+    },
+    "HT 240": {
+      "final_cancer": 0,
+      "final_dht": 0,
+      "final_diameter_um": 0.0
+    }
+  }
+}

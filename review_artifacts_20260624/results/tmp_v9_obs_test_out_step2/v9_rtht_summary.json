@@ -1,0 +1,162 @@
+{
+  "Control": {
+    "dose_gy": null,
+    "cem43": null,
+    "R2": 0.8892417846613396,
+    "pred_at_obs_days": [
+      4.0,
+      7.0,
+      11.0,
+      14.0,
+      18.0,
+      21.0
+    ],
+    "pred_um": [
+      316.4555472825021,
+      382.35699447624665,
+      484.2589685257637,
+      549.7512992710069,
+      644.8715806199708,
+      712.5121656277815
+    ],
+    "obs_um": [
+      277.561,
+      308.31,
+      407.785,
+      506.256,
+      620.377,
+      694.527
+    ],
+    "obs_source_file": "E:\\\u684c\u97622.0\\\u88c1\u526a\u5de5\u5177\\data\\literature\\bruningk2019\\extracted\\all_points.csv",
+    "obs_source_group": "Control",
+    "obs_resample_method": "piecewise_linear_clamped"
+  },
+  "2 Gy RT only": {
+    "dose_gy": 2,
+    "cem43": null,
+    "R2": 0.9567714722075696,
+    "pred_at_obs_days": [
+      4.0,
+      7.0,
+      11.0,
+      14.0,
+      18.0,
+      21.0
+    ],
+    "pred_um": [
+      317.8046847359343,
+      381.01096160924095,
+      484.9925496418136,
+      550.0968820305733,
+      640.6654736367578,
+      708.4165696702262
+    ],
+    "obs_um": [
+      266.486,
+      333.322,
+      457.778,
+      533.474,
+      629.73,
+      700.579
+    ],
+    "obs_source_file": "E:\\\u684c\u97622.0\\\u88c1\u526a\u5de5\u5177\\data\\literature\\bruningk2019\\extracted\\all_points.csv",
+    "obs_source_group": "2 Gy",
+    "obs_resample_method": "piecewise_linear_clamped"
+  },
+  "2 Gy + 40 CEM43": {
+    "dose_gy": 2,
+    "cem43": 40,
+    "R2": 0.8441051032093747,
+    "pred_at_obs_days": [
+      4.0,
+      7.0,
+      11.0,
+      14.0,
+      18.0,
+      21.0
+    ],
+    "pred_um": [
+      317.40149221509404,
+      384.6411526901029,
+      469.7932186783834,
+      511.3767622637644,
+      600.0131125219356,
+      661.3888974461134
+    ],
+    "obs_um": [
+      286.667,
+      339.69,
+      375.405,
+      447.999,
+      578.413,
+      659.907
+    ],
+    "obs_source_file": "E:\\\u684c\u97622.0\\\u88c1\u526a\u5de5\u5177\\data\\literature\\bruningk2019\\extracted\\all_points.csv",
+    "obs_source_group": "2 Gy + 40 CEM43",
+    "obs_resample_method": "piecewise_linear_clamped"
+  },
+  "2 Gy + 80 CEM43": {
+    "dose_gy": 2,
+    "cem43": 80,
+    "R2": -4.02331779102682,
+    "pred_at_obs_days": [
+      4.0,
+      7.0,
+      11.0,
+      14.0,
+      18.0,
+      21.0
+    ],
+    "pred_um": [
+      317.97613339627696,
+      378.5567938512513,
+      438.8754881211501,
+      482.72175557555846,
+      504.3871688937923,
+      521.7313314193119
+    ],
+    "obs_um": [
+      276.577,
+      299.818,
+      302.459,
+      307.245,
+      356.819,
+      436.857
+    ],
+    "obs_source_file": "E:\\\u684c\u97622.0\\\u88c1\u526a\u5de5\u5177\\data\\literature\\bruningk2019\\extracted\\all_points.csv",
+    "obs_source_group": "2 Gy + 80 CEM43",
+    "obs_resample_method": "piecewise_linear_clamped"
+  },
+  "2 Gy + 160 CEM43": {
+    "dose_gy": 2,
+    "cem43": 160,
+    "R2": -39.44052626821828,
+    "pred_at_obs_days": [
+      4.0,
+      7.0,
+      11.0,
+      14.0,
+      18.0,
+      21.0
+    ],
+    "pred_um": [
+      317.0325983026282,
+      355.49307752283994,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "obs_um": [
+      281.622,
+      265.018,
+      269.369,
+      259.324,
+      224.089,
+      190.922
+    ],
+    "obs_source_file": "E:\\\u684c\u97622.0\\\u88c1\u526a\u5de5\u5177\\data\\literature\\bruningk2019\\extracted\\all_points.csv",
+    "obs_source_group": "2 Gy + 160 CEM43",
+    "obs_resample_method": "piecewise_linear_clamped"
+  }
+}

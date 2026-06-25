@@ -1,0 +1,55 @@
+﻿model,group,terminal_error_um
+baseline_v9,Control,16.34699999999998
+baseline_v9,2 Gy RT only,16.206999999999994
+baseline_v9,HT 80 CEM43,-156.42499999999995
+baseline_v9,HT 240 CEM43,-465.235
+baseline_v9,2 Gy + 80 CEM43,0.10599999999999454
+baseline_v9,2 Gy + 160 CEM43,-180.721
+no_v9_features,Control,16.34699999999998
+no_v9_features,2 Gy RT only,14.940000000000055
+no_v9_features,HT 80 CEM43,-111.37400000000002
+no_v9_features,HT 240 CEM43,-465.235
+no_v9_features,2 Gy + 80 CEM43,107.65999999999997
+no_v9_features,2 Gy + 160 CEM43,-180.721
+no_dht_clear,Control,16.34699999999998
+no_dht_clear,2 Gy RT only,14.940000000000055
+no_dht_clear,HT 80 CEM43,-165.586
+no_dht_clear,HT 240 CEM43,-465.235
+no_dht_clear,2 Gy + 80 CEM43,77.69399999999996
+no_dht_clear,2 Gy + 160 CEM43,-180.721
+no_reoxygenation,Control,16.34699999999998
+no_reoxygenation,2 Gy RT only,14.940000000000055
+no_reoxygenation,HT 80 CEM43,-106.48400000000004
+no_reoxygenation,HT 240 CEM43,-465.235
+no_reoxygenation,2 Gy + 80 CEM43,94.47799999999995
+no_reoxygenation,2 Gy + 160 CEM43,-180.721
+ht240_fit_candidate,Control,16.34699999999998
+ht240_fit_candidate,2 Gy RT only,14.940000000000055
+ht240_fit_candidate,HT 80 CEM43,14.638000000000034
+ht240_fit_candidate,HT 240 CEM43,14.053999999999974
+ht240_fit_candidate,2 Gy + 80 CEM43,220.524
+ht240_fit_candidate,2 Gy + 160 CEM43,471.20000000000005
+rtht80_fit_candidate,Control,16.34699999999998
+rtht80_fit_candidate,2 Gy RT only,14.940000000000055
+rtht80_fit_candidate,HT 80 CEM43,-213.889
+rtht80_fit_candidate,HT 240 CEM43,-465.235
+rtht80_fit_candidate,2 Gy + 80 CEM43,15.166999999999916
+rtht80_fit_candidate,2 Gy + 160 CEM43,-180.721
+m1_best,Control,16.34699999999998
+m1_best,2 Gy RT only,16.206999999999994
+m1_best,HT 80 CEM43,-156.42499999999995
+m1_best,HT 240 CEM43,-465.235
+m1_best,2 Gy + 80 CEM43,17.041999999999916
+m1_best,2 Gy + 160 CEM43,-180.721
+m1_plus_ht_recal,Control,17.551000000000045
+m1_plus_ht_recal,2 Gy RT only,14.940000000000055
+m1_plus_ht_recal,HT 80 CEM43,9.258000000000038
+m1_plus_ht_recal,HT 240 CEM43,-207.59300000000002
+m1_plus_ht_recal,2 Gy + 80 CEM43,221.26699999999994
+m1_plus_ht_recal,2 Gy + 160 CEM43,448.697
+ht_only_best,Control,17.551000000000045
+ht_only_best,2 Gy RT only,14.940000000000055
+ht_only_best,HT 80 CEM43,9.122000000000071
+ht_only_best,HT 240 CEM43,-0.47200000000003683
+ht_only_best,2 Gy + 80 CEM43,215.015
+ht_only_best,2 Gy + 160 CEM43,466.17499999999995

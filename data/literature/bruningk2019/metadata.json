@@ -1,0 +1,69 @@
+{
+  "paper_id": "bruningk2019",
+  "title": "A cellular automaton model for spheroid response to radiation and hyperthermia treatments",
+  "doi": "10.1038/s41598-019-54117-x",
+  "source_images": [
+    "E:\\桌面2.0\\裁剪工具\\data\\literature\\bruningk2019\\source_fig5A.png",
+    "E:\\桌面2.0\\裁剪工具\\data\\literature\\bruningk2019\\source_fig6.png"
+  ],
+  "data_status": "preliminary_semiautomatic_digitization_from_screenshots",
+  "notes": [
+    "Values were extracted from screenshots provided by the user, not directly from publisher source data.",
+    "Source screenshots were copied into this workspace under ASCII file names to avoid Windows path encoding issues.",
+    "Black experimental markers are prioritized over the red simulation line, but manual review is still recommended.",
+    "y_sem_um is intentionally left blank in this first pass.",
+    "Review recommended before publication or final benchmarking."
+  ],
+  "summary": {
+    "fig5_Control": {
+      "points": 18,
+      "image_file": "E:\\桌面2.0\\裁剪工具\\data\\literature\\bruningk2019\\source_fig5A.png",
+      "panel": "A"
+    },
+    "fig6_10 Gy": {
+      "points": 20,
+      "image_file": "E:\\桌面2.0\\裁剪工具\\data\\literature\\bruningk2019\\source_fig6.png",
+      "panel": "top"
+    },
+    "fig6_5 Gy": {
+      "points": 22,
+      "image_file": "E:\\桌面2.0\\裁剪工具\\data\\literature\\bruningk2019\\source_fig6.png",
+      "panel": "top"
+    },
+    "fig6_2 Gy": {
+      "points": 21,
+      "image_file": "E:\\桌面2.0\\裁剪工具\\data\\literature\\bruningk2019\\source_fig6.png",
+      "panel": "top"
+    },
+    "fig6_240 CEM43": {
+      "points": 20,
+      "image_file": "E:\\桌面2.0\\裁剪工具\\data\\literature\\bruningk2019\\source_fig6.png",
+      "panel": "middle"
+    },
+    "fig6_80 CEM43": {
+      "points": 21,
+      "image_file": "E:\\桌面2.0\\裁剪工具\\data\\literature\\bruningk2019\\source_fig6.png",
+      "panel": "middle"
+    },
+    "fig6_40 CEM43": {
+      "points": 22,
+      "image_file": "E:\\桌面2.0\\裁剪工具\\data\\literature\\bruningk2019\\source_fig6.png",
+      "panel": "middle"
+    },
+    "fig6_2 Gy + 160 CEM43": {
+      "points": 19,
+      "image_file": "E:\\桌面2.0\\裁剪工具\\data\\literature\\bruningk2019\\source_fig6.png",
+      "panel": "bottom"
+    },
+    "fig6_2 Gy + 80 CEM43": {
+      "points": 20,
+      "image_file": "E:\\桌面2.0\\裁剪工具\\data\\literature\\bruningk2019\\source_fig6.png",
+      "panel": "bottom"
+    },
+    "fig6_2 Gy + 40 CEM43": {
+      "points": 21,
+      "image_file": "E:\\桌面2.0\\裁剪工具\\data\\literature\\bruningk2019\\source_fig6.png",
+      "panel": "bottom"
+    }
+  }
+}

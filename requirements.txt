@@ -1,0 +1,22 @@
+# v9 阶段 G 完整可复现代码包 — 依赖清单
+# Tumor Cellular Automaton (CA) 模型 v9 — Brüningk 2019 HCT116 Spheroid
+# 阶段 G: HT 改进 + 大 grid (100³) + RTHT 组合治疗
+
+# ===== 核心科学计算 =====
+numpy>=1.24.0,<2.0
+scipy>=1.10.0
+
+# ===== 可视化 =====
+matplotlib>=3.7.0
+scikit-image>=0.20.0  # 用于 O2 场 3D 等值面渲染 (marching_cubes)
+
+# ===== 3D 渲染 (可选) =====
+# pyvista>=0.40.0  # 可选, 高级 3D 渲染
+
+# ===== 数据 / 工具 (v9 已不再使用) =====
+# pandas>=2.0.0  # 可选, 实验数据处理
+# seaborn>=0.12.0  # 可选, 高级统计图
+
+# ===== 测试 (开发用) =====
+# pytest>=7.0
+# pytest-cov>=4.0

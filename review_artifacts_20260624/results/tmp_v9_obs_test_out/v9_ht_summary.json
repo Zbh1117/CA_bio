@@ -1,0 +1,122 @@
+{
+  "Control": {
+    "R2_v9": 0.8892417846613396,
+    "pred_at_obs_days": [
+      4.0,
+      7.0,
+      11.0,
+      14.0,
+      18.0,
+      21.0
+    ],
+    "pred_um": [
+      316.4555472825021,
+      382.35699447624665,
+      484.2589685257637,
+      549.7512992710069,
+      644.8715806199708,
+      712.5121656277815
+    ],
+    "obs_um": [
+      277.561,
+      308.31,
+      407.785,
+      506.256,
+      620.377,
+      694.527
+    ],
+    "obs_source_file": "E:\\\u684c\u97622.0\\\u88c1\u526a\u5de5\u5177\\data\\literature\\bruningk2019\\extracted\\all_points.csv",
+    "obs_source_group": "Control",
+    "obs_resample_method": "piecewise_linear_clamped"
+  },
+  "HT 40 CEM43": {
+    "R2_v9": 0.410490160396185,
+    "pred_at_obs_days": [
+      4.0,
+      7.0,
+      11.0,
+      14.0,
+      18.0,
+      21.0
+    ],
+    "pred_um": [
+      316.1937838933098,
+      382.0329239225063,
+      475.6697095644247,
+      513.4937311795012,
+      600.1928729386931,
+      652.9649799157509
+    ],
+    "obs_um": [
+      282.412,
+      368.166,
+      488.056,
+      555.67,
+      339.084,
+      709.118
+    ],
+    "obs_source_file": "E:\\\u684c\u97622.0\\\u88c1\u526a\u5de5\u5177\\data\\literature\\bruningk2019\\extracted\\all_points.csv",
+    "obs_source_group": "40 CEM43",
+    "obs_resample_method": "piecewise_linear_clamped"
+  },
+  "HT 80 CEM43": {
+    "R2_v9": 0.7054956949808265,
+    "pred_at_obs_days": [
+      4.0,
+      7.0,
+      11.0,
+      14.0,
+      18.0,
+      21.0
+    ],
+    "pred_um": [
+      315.8583005986348,
+      382.24990790430076,
+      457.1598742441297,
+      477.843590308316,
+      510.6765475728295,
+      551.4433082520067
+    ],
+    "obs_um": [
+      294.765,
+      320.294,
+      368.882,
+      416.252,
+      551.803,
+      667.086
+    ],
+    "obs_source_file": "E:\\\u684c\u97622.0\\\u88c1\u526a\u5de5\u5177\\data\\literature\\bruningk2019\\extracted\\all_points.csv",
+    "obs_source_group": "80 CEM43",
+    "obs_resample_method": "piecewise_linear_clamped"
+  },
+  "HT 240 CEM43": {
+    "R2_v9": -10.93170452877621,
+    "pred_at_obs_days": [
+      4.0,
+      7.0,
+      11.0,
+      14.0,
+      18.0,
+      21.0
+    ],
+    "pred_um": [
+      315.6713966546919,
+      345.317923421166,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "obs_um": [
+      287.353,
+      293.882,
+      185.971,
+      186.656,
+      267.683,
+      361.773
+    ],
+    "obs_source_file": "E:\\\u684c\u97622.0\\\u88c1\u526a\u5de5\u5177\\data\\literature\\bruningk2019\\extracted\\all_points.csv",
+    "obs_source_group": "240 CEM43",
+    "obs_resample_method": "piecewise_linear_clamped"
+  }
+}

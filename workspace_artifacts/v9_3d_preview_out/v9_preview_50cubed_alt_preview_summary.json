@@ -1,0 +1,14 @@
+[
+  {
+    "mode": "2d_slices",
+    "grid_size": 50,
+    "figure": "E:\\桌面2.0\\裁剪工具\\v9_3d_preview_out\\v9_preview_50cubed_2d_slices.png",
+    "render_s": 0.8182940483093262
+  },
+  {
+    "mode": "3d_points",
+    "grid_size": 50,
+    "figure": "E:\\桌面2.0\\裁剪工具\\v9_3d_preview_out\\v9_preview_50cubed_3d_points.png",
+    "render_s": 1.428504467010498
+  }
+]
